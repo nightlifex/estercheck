@@ -8,16 +8,16 @@
     "officialPageUrl": "https://www.ecb.europa.eu/stats/financial_markets_and_interest_rates/euro_short-term_rate/html/index.en.html"
   },
   "unit": "percent",
-  "publicationDate": "2026-12-28",
+  "publicationDate": "2026-12-29",
   "publicationTime": "08:00",
-  "referenceDate": "2026-12-24",
-  "lastSuccessfulCheck": "2026-12-28T17:46:51.602Z",
-  "lastDataChange": "2026-12-28T17:46:51.602Z",
+  "referenceDate": "2026-12-28",
+  "lastSuccessfulCheck": "2026-12-29T15:45:57.846Z",
+  "lastDataChange": "2026-12-29T15:45:57.846Z",
   "current": {
-    "rate": 2.707,
-    "previousRate": 2.697,
-    "changePercentagePoints": 0.01,
-    "estimatedNetYield": 2.692,
+    "rate": 2.705,
+    "previousRate": 2.707,
+    "changePercentagePoints": -0.002,
+    "estimatedNetYield": 2.69,
     "classification": "positive"
   },
   "observations": [
@@ -7436,6 +7436,10 @@
     {
       "date": "2026-12-24",
       "rate": 2.707
+    },
+    {
+      "date": "2026-12-28",
+      "rate": 2.705
     }
   ]
 }
